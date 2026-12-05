@@ -1,0 +1,12 @@
+whenever you try to connect bluetooth but it says "connection failed: no audio endpoints registered";
+run these commmand together
+```
+systemctl --user reset-failed pipewire pipewire.socket
+systemctl --user start pipewire.socket
+systemctl --user restart pipewire
+systemctl --user restart wireplumber
+systemctl --user restart pipewire-pulse
+
+```
+and then try to connect your bluetooth
+
